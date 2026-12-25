@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>المتتاليات العددية — عشرة تمارين مع الحلول المفصلة | نهائي الشعب العلمية</title>
+<title>المتتاليات العددية — عشرة تمارين | نهائي الشعب العلمية</title>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <script>window.MathJax={tex:{inlineMath:[['\\(','\\)']]},svg:{fontCache:'none'}};</script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" async></script>
@@ -32,24 +32,17 @@ main{max-width:900px;margin:0 auto;padding:18px 16px 60px}
 .cover h2{font-size:1.2em;color:var(--accent);margin:.1em 0 .6em}
 .rule{width:140px;height:3px;background:var(--main);margin:10px auto;border-radius:3px}
 .by{display:inline-block;background:var(--band);color:var(--main);font-weight:700;padding:6px 22px;border-radius:12px;margin-top:10px}
-.idx{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:18px}
-.idx a{color:var(--main);text-decoration:none;border:1px solid var(--soft);padding:2px 14px;border-radius:20px}
-.idx a:hover{background:var(--main);color:#fff}
 h3.sec{background:var(--main);color:#fff;text-align:center;border-radius:14px;padding:4px 10px;margin:28px 0 14px;font-size:1.1em}
 .exo{background:var(--card);border:1px solid var(--soft);border-radius:18px;padding:16px 18px;margin-bottom:14px;box-shadow:var(--shadow);animation:rise .5s both}
 .exo h4{margin:0 0 8px;color:var(--main);font-size:1.05em}
 .exo .q{margin:6px 0}
 .exo .sub{margin-inline-start:1.4em}
-.solution{display:none;margin-top:12px;padding:12px 14px;border-radius:14px;background:var(--band);border-inline-start:5px solid var(--ok)}
-.exo.open .solution{display:block}
-.toggle{margin-top:8px;font-size:.9em}
 .hide{display:none!important}
 .toast{position:fixed;inset-inline:0;bottom:18px;margin:auto;width:max-content;max-width:90%;background:var(--main);color:#fff;padding:8px 20px;border-radius:14px;opacity:0;pointer-events:none;transition:.3s}
 .toast.show{opacity:1}
-body.print{--card:#fff;--bg:#fff;--ink:#111;--band:#ebf3f6;--soft:#d0dbe1;--main:#075466;--accent:#d66036;--ok:#16653d;background:#fff;background-image:none}
+body.print{--card:#fff;--bg:#fff;--ink:#111;--band:#ebf3f6;--soft:#d0dbe1;--main:#075466;--accent:#d66036;background:#fff;background-image:none}
 body.print .bar{display:none}
 body.print .exo,body.print .cover{box-shadow:none;animation:none;break-inside:avoid}
-body.print .solution{display:block}
 </style>
 </head>
 <body>
@@ -57,8 +50,6 @@ body.print .solution{display:block}
   <b>📘 المتتاليات العددية</b>
   <button data-f="all" class="on">الكل</button>
   <button data-f="exos">التمارين</button>
-  <button data-f="sols">الحلول</button>
-  <button id="showAll">إظهار الحلول</button>
   <button id="theme" title="الوضع الليلي">🌓</button>
   <a class="pri" href="suites5.pdf" download="suites5.pdf">⬇ تحميل PDF</a>
 </div>
@@ -66,7 +57,7 @@ body.print .solution{display:block}
   <section class="cover">
     <div class="badge">\(u_n\)<i>\(v_n\)</i></div>
     <h1>المتتاليات العددية</h1>
-    <h2>عشرة تمارين مع الحلول المفصلة — نهائي الشعب العلمية</h2>
+    <h2>خمسة تمارين — نهائي الشعب العلمية</h2>
     <div class="rule"></div>
     <div style="color:var(--main);font-weight:700">التراجع · التكامل · التقارب · الحصر</div>
     <div style="color:var(--main)">السنة الثالثة ثانوي · الشعب العلمية · بكالوريا 2027</div>
@@ -84,15 +75,6 @@ body.print .solution{display:block}
     <div class="q sub">أ) بيّن أن \((v_n)\) هندسية وعيّن أساسها وحدها الأول.</div>
     <div class="q sub">ب) احسب \(P_n=v_0\times v_1\times\cdots\times v_n\) ثم نهايتها.</div>
     <div class="q sub">جـ) احسب \(T_n=v_0+v_1+\cdots+v_n\).</div>
-    <div class="solution">
-      <b>الحل:</b>
-      <p>1) \(u_5-u_2=3r\Rightarrow 9-3=3r\Rightarrow r=2\). ومنه \(u_n=u_0+2n\)، و\(u_2=u_0+4=3\Rightarrow u_0=-1\). إذن \(u_n=2n-1\).</p>
-      <p>2) \(S_n=(n+1)\dfrac{u_0+u_n}{2}=(n+1)\dfrac{-1+2n-1}{2}=n(n+1)\).</p>
-      <p>3) أ) \(v_n=e^{2n-1}=e^{-1}(e^2)^n\): هندسية أساسها \(e^2\) وحدها الأول \(v_0=e^{-1}\).</p>
-      <p>ب) \(P_n=v_0^n\times q^{0+1+\cdots+n}=e^{-1}\times e^{n(n+1)}=e^{n(n+1)-1}\to+\infty\).</p>
-      <p>جـ) \(T_n=v_0\dfrac{1-(e^2)^{n+1}}{1-e^2}=e^{-1}\dfrac{e^{2n+2}-1}{e^2-1}\).</p>
-    </div>
-    <button class="toggle" onclick="this.parentElement.classList.toggle('open')">إظهار / إخفاء الحل</button>
   </section>
 
   <section class="exo" data-k="exos">
@@ -103,15 +85,6 @@ body.print .solution{display:block}
     <div class="q">3) عيّن نهاية \((u_n)\).</div>
     <div class="q">4) أ) بيّن أن \(\ln u_{n+1}=\ln u_n-u_n\).</div>
     <div class="q sub">ب) استنتج \(u_0+u_1+\cdots+u_{n-1}=-\ln u_n\) ثم نهايتها.</div>
-    <div class="solution">
-      <b>الحل:</b>
-      <p>1) بالتراجع: \(u_0=1>0\)، وإذا كان \(u_n>0\) فإن \(u_{n+1}=u_n e^{-u_n}>0\).</p>
-      <p>2) \(u_{n+1}-u_n=u_n(e^{-u_n}-1)<0\) لأن \(u_n>0\)، إذن متناقصة تمامًا. وهي مصغورة بـ \(0\)، فمتقاربة.</p>
-      <p>3) النهاية \(\ell\) تحقق \(\ell=\ell e^{-\ell}\)، ومنه \(\ell=0\) (لأن \(\ell>0\) يقتضي \(e^{-\ell}=1\Rightarrow\ell=0\)، تناقض). إذن \(\lim u_n=0\).</p>
-      <p>4) أ) \(\ln u_{n+1}=\ln u_n-u_n\).</p>
-      <p>ب) بالجمع: \(\sum(u_k)=\ln u_0-\ln u_n=-\ln u_n\)، وبما أن \(u_n\to0\) فإن \(-\ln u_n\to+\infty\).</p>
-    </div>
-    <button class="toggle" onclick="this.parentElement.classList.toggle('open')">إظهار / إخفاء الحل</button>
   </section>
 
   <section class="exo" data-k="exos">
@@ -122,15 +95,6 @@ body.print .solution{display:block}
     <div class="q">3) أ) بيّن \(I_n\ge0\). ب) بيّن أن \((I_n)\) متناقصة ومتقاربة.</div>
     <div class="q">4) أ) بيّن \(x^n e^x\le e x^n\)، ثم \(I_n\le\frac{e}{n+1}\). ب) احسب \(\lim I_n\).</div>
     <div class="q">5) بيّن \((n+1)I_n=e-I_{n+1}\)، ثم استنتج \(\lim nI_n\).</div>
-    <div class="solution">
-      <b>الحل:</b>
-      <p>1) \(I_0=[e^x]_0^1=e-1\).</p>
-      <p>2) تكامل بالتجزئة: \(I_{n+1}=[x^{n+1}e^x]_0^1-(n+1)\int_0^1 x^n e^x dx=e-(n+1)I_n\). ومنه \(I_1=e-(e-1)=1\)، و\(I_2=e-2I_1=e-2\).</p>
-      <p>3) أ) الدالة تحت التكامل موجبة، إذن \(I_n\ge0\). ب) \(I_{n+1}-I_n=\int_0^1 x^n(x-1)e^x dx\le0\)، إذن متناقصة، ومصغورة بـ0 فمتقاربة.</p>
-      <p>4) أ) على \([0,1]\): \(e^x\le e\)، إذن \(I_n\le e\int_0^1 x^n dx=\frac{e}{n+1}\to0\). ب) بالحصر \(\lim I_n=0\).</p>
-      <p>5) من العلاقة: \(nI_n\to e\) (لأن \(I_n\to0\) و\(I_{n+1}\to0\)).</p>
-    </div>
-    <button class="toggle" onclick="this.parentElement.classList.toggle('open')">إظهار / إخفاء الحل</button>
   </section>
 
   <section class="exo" data-k="exos">
@@ -139,32 +103,16 @@ body.print .solution{display:block}
     <div class="q">1) احسب \(J_1\).</div>
     <div class="q">2) أ) بيّن \(x^{n+1}\le x^n\)، ثم \(\frac{1}{1+x^{n+1}}\ge\frac{1}{1+x^n}\). ب) استنتج اتجاه تغير \((J_n)\).</div>
     <div class="q">3) أ) بيّن \(1-x^n\le\frac{1}{1+x^n}\le1\). ب) استنتج \(\frac{n}{n+1}\le J_n\le1\). جـ) احسب \(\lim J_n\).</div>
-    <div class="solution">
-      <b>الحل:</b>
-      <p>1) \(J_1=\int_0^1\frac{dx}{1+x}=[\ln(1+x)]_0^1=\ln2\).</p>
-      <p>2) أ) على \([0,1]\): \(x^{n+1}=x\cdot x^n\le x^n\)، فالمقام أصغر والكسر أكبر. ب) إذن \(J_{n+1}\ge J_n\): متزايدة.</p>
-      <p>3) أ) من \(\frac{1}{1+x^n}=1-\frac{x^n}{1+x^n}\) ومن \(0\le\frac{x^n}{1+x^n}\le x^n\) ينتج \(1-x^n\le\frac{1}{1+x^n}\le1\). ب) بالتكامل: \(1-\frac{1}{n+1}\le J_n\le1\)، أي \(\frac{n}{n+1}\le J_n\le1\). جـ) بالحصر \(\lim J_n=1\).</p>
-    </div>
-    <button class="toggle" onclick="this.parentElement.classList.toggle('open')">إظهار / إخفاء الحل</button>
   </section>
 
   <section class="exo" data-k="exos">
-    <h4>التمرين الخامس — طريقة تقريب الجذر التربيعي</h4>
+    <h4>التمرين الخامس — طريقة لتقريب الجذر التربيعي</h4>
     <div class="q">\(u_0=2\)، \(u_{n+1}=\frac12\left(u_n+\frac{2}{u_n}\right)\).</div>
     <div class="q">1) احسب \(u_1\) و\(u_2\).</div>
     <div class="q">2) أ) بيّن \(u_{n+1}-\sqrt2=\frac{(u_n-\sqrt2)^2}{2u_n}\). ب) استنتج \(u_n\ge\sqrt2\).</div>
     <div class="q">3) بيّن أن \((u_n)\) متناقصة ومتقاربة.</div>
     <div class="q">4) أ) بيّن \(0\le u_{n+1}-\sqrt2\le\frac12(u_n-\sqrt2)\). ب) استنتج \(0\le u_n-\sqrt2\le(\frac12)^n(2-\sqrt2)\)، ثم \(\lim u_n\).</div>
     <div class="q">5) أصغر \(n\) بحيث \(u_n-\sqrt2\le10^{-2}\).</div>
-    <div class="solution">
-      <b>الحل:</b>
-      <p>1) \(u_1=\frac12(2+1)=\frac32\)، \(u_2=\frac12(\frac32+\frac43)=\frac{17}{12}\).</p>
-      <p>2) أ) حساب مباشر. ب) بالتراجع: \(u_0=2\ge\sqrt2\)، وإذا كان \(u_n\ge\sqrt2\) فإن \(u_{n+1}-\sqrt2=\frac{(u_n-\sqrt2)^2}{2u_n}\ge0\).</p>
-      <p>3) \(u_{n+1}-u_n=\frac{2-u_n^2}{2u_n}\le0\) لأن \(u_n^2\ge2\). إذن متناقصة ومصغورة بـ\(\sqrt2\)، فمتقاربة نحو \(\sqrt2\).</p>
-      <p>4) أ) من العلاقة ومن \(u_n\ge\sqrt2\). ب) بالتراجع: \(0\le u_n-\sqrt2\le(\frac12)^n(2-\sqrt2)\to0\).</p>
-      <p>5) نحل \((\frac12)^n(2-\sqrt2)\le10^{-2}\)، أي \(n\ge\frac{\ln(100(2-\sqrt2))}{\ln2}\approx6.2\)، إذن أصغر \(n=7\).</p>
-    </div>
-    <button class="toggle" onclick="this.parentElement.classList.toggle('open')">إظهار / إخفاء الحل</button>
   </section>
 
   <section class="exo" data-k="exos">
@@ -175,15 +123,6 @@ body.print .solution{display:block}
     <div class="q">3) \(v_n=\ln u_n-\ln2\). أ) بيّن أن \((v_n)\) هندسية. ب) اكتب \(v_n\) و\(u_n\) بدلالة \(n\)، ثم \(\lim u_n\).</div>
     <div class="q">4) بيّن أن \((u_n)\) متزايدة.</div>
     <div class="q">5) أصغر \(n\) بحيث \(u_n>1.99\).</div>
-    <div class="solution">
-      <b>الحل:</b>
-      <p>1) \(u_1=\sqrt2\)، \(u_2=\sqrt{2\sqrt2}=2^{3/4}\).</p>
-      <p>2) بالتراجع: \(u_0=1\in]0,2[\)، وإذا كان \(0<u_n<2\) فإن \(0<2u_n<4\)، إذن \(0<u_{n+1}<2\).</p>
-      <p>3) أ) \(v_{n+1}=\ln\sqrt{2u_n}-\ln2=\frac12(\ln u_n-\ln2)=\frac12 v_n\): هندسية أساسها \(\frac12\) وحدها الأول \(v_0=\ln\frac12=-\ln2\). ب) \(v_n=-(\frac12)^n\ln2\)، ومنه \(u_n=2e^{v_n}=2^{1-(\frac12)^n}\to2\).</p>
-      <p>4) \(u_{n+1}^2-u_n^2=2u_n-u_n^2=u_n(2-u_n)>0\): متزايدة.</p>
-      <p>5) \(2^{1-(\frac12)^n}>1.99\iff 1-(\frac12)^n>\log_2(1.99)\approx0.9928\iff (\frac12)^n<0.0072\iff n\ge8\).</p>
-    </div>
-    <button class="toggle" onclick="this.parentElement.classList.toggle('open')">إظهار / إخفاء الحل</button>
   </section>
 
   <section class="exo" data-k="exos">
@@ -193,14 +132,6 @@ body.print .solution{display:block}
     <div class="q">2) \(s_n=a_n+b_n\): بيّن أنها ثابتة واحسب قيمتها.</div>
     <div class="q">3) \(d_n=b_n-a_n\): بيّن أنها هندسية وعيّن أساسها وحدها الأول، ثم \(d_n\).</div>
     <div class="q">4) أ) استنتج \(a_n\) و\(b_n\). ب) بيّن أنهما متجاورتان وعيّن نهايتهما المشتركة.</div>
-    <div class="solution">
-      <b>الحل:</b>
-      <p>1) \(a_1=3\)، \(b_1=5\)، \(a_2=\frac{11}{3}\)، \(b_2=\frac{13}{3}\).</p>
-      <p>2) \(s_{n+1}=a_{n+1}+b_{n+1}=a_n+b_n=s_n\): ثابتة، \(s_n=s_0=8\).</p>
-      <p>3) \(d_{n+1}=b_{n+1}-a_{n+1}=\frac{b_n-a_n}{3}=\frac13 d_n\): هندسية أساسها \(\frac13\)، \(d_0=6\)، إذن \(d_n=6(\frac13)^n\).</p>
-      <p>4) أ) \(b_n+a_n=8\) و\(b_n-a_n=6(\frac13)^n\)، إذن \(a_n=4-3(\frac13)^n\) و\(b_n=4+3(\frac13)^n\). ب) كلتاهما تؤول إلى \(4\)، و\(a_n\le4\le b_n\): متجاورتان، النهاية المشتركة \(4\).</p>
-    </div>
-    <button class="toggle" onclick="this.parentElement.classList.toggle('open')">إظهار / إخفاء الحل</button>
   </section>
 
   <section class="exo" data-k="exos">
@@ -209,14 +140,6 @@ body.print .solution{display:block}
     <div class="q">2) بيّن بالتراجع أن \(1^3+2^3+\cdots+n^3=\left(\frac{n(n+1)}{2}\right)^2\).</div>
     <div class="q">3) بيّن متراجحة برنولي \((1+a)^n\ge1+na\)، ثم استنتج \(\lim q^n=+\infty\) إذا \(q>1\).</div>
     <div class="q">4) \(u_0=1\)، \(u_{n+1}=u_n+2n+3\): خمّن \(u_n\) وبرهن بالتراجع.</div>
-    <div class="solution">
-      <b>الحل:</b>
-      <p>1) من أجل \(n=0\): \(4^0-1=0\) يقبل القسمة. إذا كان \(4^n\equiv1\pmod3\) فإن \(4^{n+1}-1=4\cdot4^n-1\equiv4-1=3\equiv0\pmod3\).</p>
-      <p>2) الأساس \(n=1\): \(1=1\). الانتقال: \(\sum_{k=1}^{n+1}k^3=\frac{n^2(n+1)^2}{4}+(n+1)^3=(n+1)^2\frac{n^2+4n+4}{4}=\frac{(n+1)^2(n+2)^2}{4}\).</p>
-      <p>3) بالتراجع: \((1+a)^{n+1}\ge(1+na)(1+a)=1+(n+1)a+na^2\ge1+(n+1)a\). إذا \(q>1\) نضع \(a=q-1>0\)، إذن \(q^n\ge1+n(q-1)\to+\infty\).</p>
-      <p>4) الحدود: \(u_0=1\)، \(u_1=4\)، \(u_2=11\)، \(u_3=22\): \(u_n=n^2+2n+1=(n+1)^2\). بالتراجع: \(u_{n+1}=(n+1)^2+2n+3=(n+2)^2\).</p>
-    </div>
-    <button class="toggle" onclick="this.parentElement.classList.toggle('open')">إظهار / إخفاء الحل</button>
   </section>
 
   <section class="exo" data-k="exos">
@@ -226,14 +149,6 @@ body.print .solution{display:block}
     <div class="q">2) أ) بيّن \(\frac{w_{n+1}}{w_n}=\frac{(n+1)^2}{2n^2}\). ب) بيّن \(\frac{w_{n+1}}{w_n}\le\frac89\) من أجل \(n\ge3\). جـ) استنتج أن \((w_n)\) متناقصة ابتداء من \(3\) ومتقاربة.</div>
     <div class="q">3) أ) بيّن \(0<w_n\le\frac98(\frac89)^{n-3}\) من أجل \(n\ge3\). ب) احسب \(\lim w_n\).</div>
     <div class="q">4) استنتج \(\lim \frac{n^2}{2^n}\) ثم \(\lim \frac{2^n}{n^2}\).</div>
-    <div class="solution">
-      <b>الحل:</b>
-      <p>1) \(w_1=\frac12\)، \(w_2=1\)، \(w_3=\frac98\)، \(w_4=1\).</p>
-      <p>2) أ) حساب مباشر. ب) المتباينة \(\frac{(n+1)^2}{2n^2}\le\frac89\) تكافئ \(9(n+1)^2\le16n^2\iff 7n^2-18n-9\ge0\)، وهي محققة من أجل \(n\ge3\). جـ) إذن \((w_n)\) متناقصة من \(3\)، ومصغورة بـ\(0\)، فمتقاربة.</p>
-      <p>3) أ) بالتراجع: \(w_n\le w_3(\frac89)^{n-3}=\frac98(\frac89)^{n-3}\). ب) بالحصر \(\lim w_n=0\).</p>
-      <p>4) \(\lim\frac{n^2}{2^n}=0\)، ومنه \(\lim\frac{2^n}{n^2}=+\infty\).</p>
-    </div>
-    <button class="toggle" onclick="this.parentElement.classList.toggle('open')">إظهار / إخفاء الحل</button>
   </section>
 
   <section class="exo" data-k="exos">
@@ -243,14 +158,6 @@ body.print .solution{display:block}
     <div class="q">2) بيّن \(S_{n+1}-S_n=\frac{1}{2n+1}-\frac{1}{2n+2}\)، ثم اتجاه تغير \((S_n)\).</div>
     <div class="q">3) أ) بيّن \(\int_j^{j+1}\frac{dx}{x}\le\frac1j\le\int_{j-1}^{j}\frac{dx}{x}\). ب) استنتج \(\ln\frac{2n+1}{n+1}\le S_n\le\ln2\).</div>
     <div class="q">4) استنتج تقارب \((S_n)\) وعيّن نهايتها.</div>
-    <div class="solution">
-      <b>الحل:</b>
-      <p>1) \(S_1=\frac12\)، \(S_2=\frac13+\frac14=\frac7{12}\).</p>
-      <p>2) \(S_{n+1}-S_n=\frac{1}{2n+1}-\frac{1}{2n+2}>0\): متزايدة.</p>
-      <p>3) أ) من رتابة \(1/x\): على \([j,j+1]\)، \(\frac1{j+1}\le\frac1x\le\frac1j\)، وبالتكامل نحصل على المطلوب. ب) بالجمع من \(j=1\) إلى \(n\): \(\ln\frac{2n+1}{n+1}\le S_n\le\ln2\).</p>
-      <p>4) متزايدة ومكبورة بـ\(\ln2\)، فهي متقاربة. وبما أن \(\ln\frac{2n+1}{n+1}\to\ln2\)، فالنهاية هي \(\ln2\).</p>
-    </div>
-    <button class="toggle" onclick="this.parentElement.classList.toggle('open')">إظهار / إخفاء الحل</button>
   </section>
 
   <div style="text-align:center;margin:24px 0">
@@ -266,7 +173,6 @@ document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===b));
   const f=b.dataset.f; document.querySelectorAll('[data-k]').forEach(e=>e.classList.toggle('hide',f!=='all'&&e.dataset.k!==f));
 });
-$('#showAll').onclick=e=>{const on=document.body.classList.toggle('all');e.target.textContent=on?'إخفاء الحلول':'إظهار الحلول';document.querySelectorAll('.exo').forEach(x=>x.classList.toggle('open',on));};
 $('#theme').onclick=()=>{const h=document.documentElement,dark=getComputedStyle(h).getPropertyValue('--bg').trim()==='#0f1720';h.dataset.theme=dark?'light':'dark';};
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),3200);}
 </script>
